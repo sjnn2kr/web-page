@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>나의 첫 깃허브 페이지</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; background-color: #f4f4f9; }
+        h1 { color: #333; }
+        .card { background: white; padding: 20px; border-radius: 10px; display: inline-block; shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>안녕하세요! 깃허브 웹사이트입니다 🚀</h1>
+        <p>이 페이지는 GitHub Pages를 통해 실행되고 있습니다.</p>
+        <p id="time"></p>
+    </div>
+
+    <script>
+        document.getElementById('time').innerText = "현재 접속 시간: " + new Date().toLocaleString();
+    </script>
+</body>
+</html>
